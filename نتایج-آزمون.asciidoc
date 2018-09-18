@@ -1,6 +1,6 @@
 **فرانت ** با vue پیاده سازی شده. 
 
-[لینک پروژه ](https://github.com/meysamrazmi/moshavereh) 
+https://github.com/meysamrazmi/moshavereh
 
 **بک **اون هم تو ماژول custome_808_ajax هستش که تیبل moshavereh هم براش ساختم تو دیتابیس
 
