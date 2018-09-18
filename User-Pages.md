@@ -1,1 +1,1 @@
-نتایج آزمون
+[نتایج آزمون](https://github.com/meysamrazmi/808/wiki/%D9%86%D8%AA%D8%A7%DB%8C%D8%AC-%D8%A2%D8%B2%D9%85%D9%88%D9%86)
